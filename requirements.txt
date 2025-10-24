@@ -1,0 +1,34 @@
+# Machine Learning and AI
+scikit-learn==1.3.0
+tensorflow==2.13.0
+torch==2.0.1
+torchvision==0.15.2
+numpy==1.24.3
+pandas==1.5.3
+
+# Deep Learning and Reinforcement Learning
+gymnasium==0.28.1
+stable-baselines3==2.0.0
+keras==2.13.1
+
+# Data Processing and Analysis
+matplotlib==3.7.1
+seaborn==0.12.2
+plotly==5.15.0
+
+# Network Analysis
+scapy==2.5.0
+netaddr
+pyshark==0.6
+
+# Utilities
+joblib==1.3.1
+pickle-mixin==1.0.2
+tqdm==4.65.0
+PyYAML==6.0.3
+requests==2.31.0
+
+# Development and Testing
+pytest==7.4.0
+jupyter==1.0.0
+ipython==8.14.0
